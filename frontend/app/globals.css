@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700&display=swap');
+
+:root {
+  --turquoise: #1CCACB;
+  --cookie: #E8D3B0;
+  --navy: #1D2935;
+  --cream: #FDF6ED;
+  --stone: #A9B0C4;
+  --background: linear-gradient(180deg, #F7FCFF 0%, #FFF9F1 100%);
+}
+
+@theme inline {
+  --color-turquoise: #1CCACB;
+  --color-cookie: #E8D3B0;
+  --color-navy: #1D2935;
+  --color-cream: #FDF6ED;
+  --color-stone: #A9B0C4;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Nunito', 'Quicksand', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #F7FCFF 0%, #FFF9F1 100%);
+  background-attachment: fixed;
+  color: var(--navy);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
